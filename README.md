@@ -244,6 +244,8 @@ There are lots of other valuable online resources. We are not trying to be exhau
 
 * [EOD historical data](https://eodhistoricaldata.com/) - historical data
 
+* [Deribit Crypto Options Vol MCP](https://www.mcpstamp.com/free-servers/deribit-crypto-options-vol-mcp/) - free zero-auth MCP server for BTC and ETH options implied volatility and market data
+
 * [intrinio](https://intrinio.com/) - financial data
 
 * [arctic](https://github.com/manahl/arctic) - High performance datastore from [Man AHL](https://www.ahl.com/) for time series and tick data 
